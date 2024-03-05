@@ -1,7 +1,6 @@
 ## Installation:
 
-Video Guide
-![](https://youtu.be/VKr8TzOj1mo)
+### [Video Guide](https://www.youtube.com/watch?v=VKr8TzOj1mo)
 
 For Windows users: There is minimal installation! A 3ds emulator is provided alongside the custom textures. Simply extract the folder on your desktop (or if that's not possible, preferably somewhere on your fastest hard drive, and preferably not nested inside too many folders), and start the emulator using "Zelda OOT3D 4K.exe". Then get [your own dumped game rom](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html) of Zelda: Ocarina of Time 3D and load it. If you are playing the PAL (European) or JAP (Japanese) version of the game, you must also run the included script file called "DOUBLE CLICK THIS to use the PAL (European) version, or textures won't load!.bat" file inside of the folder in the texture pack directory called "IF YOU USE THE EUROPEAN (PAL) VERSION, RUN THIS", or else the custom textures won't load. NO GAME ROM OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. DO NOT ASK FOR THEM HERE OR ON DISCORD, OR YOU WILL BE MUTED.
 
