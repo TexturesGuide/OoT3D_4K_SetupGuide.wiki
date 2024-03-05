@@ -90,21 +90,21 @@ There is currently no convenient way to set up a HD HUD for OOT3D. However, ther
 
 ​
 
-To do this, you will need the following:
+**To do this, you will need the following:**
 
-Windows 10 or newer.
+* Windows 10 or newer.
 
-A relatively modern graphics card that is able to run a display at 1440p or higher!
+* A relatively modern graphics card that is able to run a display at 1440p or higher!
 
-A display of some kind.
+* A display of some kind.
 
-- The display does not need to be able to output in 1440p natively, but your operating system (Windows) MUST be set to at least 1440p for this method to work with everything aligned properly.
+* - The display does not need to be able to output in 1440p natively, but your operating system (Windows) MUST be set to at least 1440p for this method to work with everything aligned properly.
 
-- If you have an ADM or NVIDIA graphics card, then setting the resolution higher than your monitor supports in your graphics card control panel will work, and should produce great looking results.
+* - If you have an ADM or NVIDIA graphics card, then setting the resolution higher than your monitor supports in your graphics card control panel will work, and should produce great looking results.
 
-[OBS (download it from the OBS website)](https://obsproject.com/)
+* [OBS (download it from the OBS website)](https://obsproject.com/)
 
-The OBS scene collections I have created, which are provided alongside more detailed instructions in the "HD HUD Overlay Utility" which can be downloaded from the same place as the texture pack, through an optional download link (it's right below the regular download link). Use the 1440p or 4K version depending on your desired resolution.
+* The OBS scene collections I have created, which are provided alongside more detailed instructions in the "HD HUD Overlay Utility" which can be downloaded from the same place as the texture pack, through an optional download link (it's right below the regular download link). Use the 1440p or 4K version depending on your desired resolution.
 
 The custom textures for the user interface in 4K, which have been modified to work best for this method in particular. They are included in the "HD HUD Overlay Utility" download.
 
@@ -116,49 +116,49 @@ Next, just follow the included instructions that come with the HD HUD Overlay Ut
 
 ​
 
-How do I set up 60 FPS?
+## How do I set up 60 FPS?
 
 [Follow the video guide here. However, keep in mind that 60 FPS is still in early development and contains several bugs. It is not recommended for regular playthroughs yet unless you're willing to deal with said bugs!](https://www.youtube.com/watch?v=VKr8TzOj1mo)
 
 ​
 
-Why is the game crashing / freezing on startup or after a while?
+## Why is the game crashing / freezing on startup or after a while?
 
 The most likely reason is because you have "Preload Custom Textures" enabled in the emulator Graphics Settings. This feature is known to be unstable at times and can cause issues like freezing and crashes. Try disabling this feature if it's enabled and see if this fixes the problem.
 
 ​
 
-How do I enable 360 camera controls / free camera?
+## How do I enable 360 camera controls / free camera?
 
 Download the [OoT3D Camera Control Mod from here](https://github.com/Roberto-Nessy/OoT3D_Standalone_Free_Cam) and follow the instructions (Right-click on OoT3D from the game list in the emulator and select "Open Mods Location". Place the patch files ("code.ips" and "exheader.bin") there.) The mod will then run when you start the game! Works on every version of the emulator on all platforms. All regions are supported except for the japanese version of the game.
 
 ​
 
-The shaders never finish compiling!
+## The shaders never finish compiling!
 
 This is because ReShade does not yet properly support the "Seperate Windows" feature in the emulator, so unfortunately you are not yet able to use both ReShade and the seperate windows feature at the same time. Either disable / remove ReShade (delete the opengl32.dll file in the texture pack folder) or disable seperate windows in the emulator to fix the issue.
 
 ​
 
-How do I get motion controls / gyro for aiming?
+## How do I get motion controls / gyro for aiming?
 
 The emulator supports gyro input and you can use it for aiming and so on, it's highly recommended! To enable it, you can use something like [DS4Windows](https://ds4-windows.com/) (if you are using a PS4 or PS5 controller) or [BetterJoyForCemu](https://github.com/Davidobot/BetterJoy/releases/tag/v7.1) (if you are using a Switch Joy-Con or Pro Controller) to enable a "UDP Server" (this option can be found inside the settings of DS4Windows, whilst BetterJoy already has this option enabled by default when you start the program. Just make sure it's running!). Simply enable it inside of DS4Windows in the "Settings" tab and then inside of the emulator Input Settings, click on "Motion / Touch..." and set the Motion Provider to CemuhookUDP. Then enter the appropriate port in the Port: section in the same window and click on "Test" to see if it worked. If it says "Success", it should work in-game! [See this screenshot for more details.](https://i.imgur.com/ZhyeKQa.png)
 
 ​
 
-Some textures are looking really weird / being replaced with other textures!
+## Some textures are looking really weird / being replaced with other textures!
 
 This is a known issue and is likely the result of a bug in the emulator where custom textures don't load in at the correct locations if the amount of free memory is running low. The fix is surprisingly simple, just disable "Linear Filtering" inside of the emulator Graphics Settings and restart the game. Keep in mind that you should refrain from loading save states frequently, since it's prone to make the bug appear more frequently. You should only save and load the game through the in-game save system, if possible.
 
 ​
 
-Why is my game lagging a lot, even though my hardware should be enough? (I have an AMD graphics card/GPU)
+## Why is my game lagging a lot, even though my hardware should be enough? (I have an AMD graphics card/GPU)
 
 This is likely the result of AMD's poor OpenGL drivers for windows that's causing the issues. Try disabling Hardware Shaders in Emulation>Configuration>Graphics>Advanced Tab and see if that makes an improvement!
 
 ​
 
-Why have you not ported this to the N64 version / Ship of Harkinian?
+## Why have you not ported this to the N64 version / Ship of Harkinian?
 
 There are several technical reasons why the pack has not been and currently cannot be ported over to the N64 version without first overcoming major technical hurdles. Some of the these hurdles include:
 
@@ -172,7 +172,7 @@ Yes, I'm aware someone is working on porting the 3DS models and textures over fr
 
 ​
 
-When using 60 FPS, Link gets stuck inside of the first tunnel in the beginning of the game!
+## When using 60 FPS, Link gets stuck inside of the first tunnel in the beginning of the game!
 
 This is another known issue and is the result of 60 FPS messing with some animations and timings. The fix is to simply disable the 60 FPS code temporarily before going into any tunnels, and then re-enabling it once you're on the other side. You can disable / enable codes on the fly in the cheats menu in emulator, even while the game is running by holding D-Pad Down. You don't need to restart the game. There are other sections in the game where you may need to disable 60 FPS to progress. They are;
 
@@ -196,25 +196,25 @@ There is also the issue that it's almost impossible to perform spin attacks when
 
 ​
 
-Why can't I do spin attacks when using the 60 FPS version?
+## Why can't I do spin attacks when using the 60 FPS version?
 
 This is a known issue with the current 60 FPS patch, making it almost impossible to perform spin attacks. Fortunately, the spin attack is never required to beat the game. But it's an inconvenience nonetheless. This is a core issue that's being investigated and (hopefully) resolved shortly!
 
 ​
 
-Why is the game crashing / displaying "A fatal error occured."
+## Why is the game crashing / displaying "A fatal error occured."
 
 Generally, this error is caused by the texture pack folder being located too far into folders, causing the character limit to get exceeded when the game is trying to load or save data. Try moving the texture pack folder, or the 60 FPS Edition folder if you're using that, out onto your desktop or some other folder close to the root drive and see if that fixes the issue! If that does not work, try moving it to your "Program Files" folder in C:\Program Files\.
 
 ​
 
-Why is the text not crystal sharp, like in MM3D 4K and your other texture packs?
+## Why is the text not crystal sharp, like in MM3D 4K and your other texture packs?
 
 This is unfortunately because of the way OOT3D handles fonts and text in-game. Contrary to MM3D and most other games, OOT3D does not save it's font in a single texture sheet which can be edited. Instead, it generates the font for all the messages using an archaic font format called the "QuickBasic Font Format", which creates the sprites of each character in every message once they're needed before deleting them once they're not needed anymore. Because of the limitations of this font format, it is not possible to generate font larger than 8x16 pixels, which is super tiny. This is something I'm working on to resolve, to hopefully allow for crystal clear 4K text like in my other texture packs. I apologize for this inconvenience!
 
 ​
 
-How do I disable 60 FPS? It says to hold "R" but it doesn't do anything.
+## How do I disable 60 FPS? It says to hold "R" but it doesn't do anything.
 
 This is because the binding to disable 60 FPS has been changed in recent versions to be "D-Pad Down" instead of "R". A new video guide will be made to accomodate for this change moving forward. Pressing D-Pad down should make the game "twice as fast", and the audio will be sped up as well. That's how you know it's working! Releasing D-Pad down will resume the game to the regular 60 FPS at normal speed. If the code isn't working for whatever reason, make sure you are playing the NTSC (North American) version of the game, since the PAL (European) version isn't supported at 60 FPS yet. If it still isn't working, try replacing the included 60 FPS cheat code with this one, which is confirmed to work and allows toggling the 60 FPS with D-Pad down:
 
