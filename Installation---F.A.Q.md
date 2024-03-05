@@ -229,3 +229,331 @@ DD000000 00000080
 28080120 00000002
 
 D2000000 00000000
+
+## Changelog:
+
+1.9.0 (2023-11-01):
+
+Added over 120 new textures, this includes environment textures such as stone boulders, water, cliff walls, stone tiles, lava, stone bricks, gravel, doors, rope bridges etc.
+
+Much of the Fire Temple, Zora River and Gerudo Valley have also been re-textured from scratch.
+
+Completely remade shader presets and several compatibility improvements (HenrikoMagnifico Ultra 7.0)
+
+More Japanese translation textures thanks to work by "LINK"
+
+The optional 4K UI Overlay Utility now supports 1440p, and has been improved in several ways.
+
+Several miscellaneous changes and improvements.
+
+1.8.0 (2023-06-01):
+
+Another massive update with 200+ new textures
+
+Modified final battle to be a lot darker like in the original
+
+Many bug fixes and improvements, such as fixes for the common stuttering that could occur and the infamous "texture swapping bug" is gone for good
+
+Improved support for the OoT3D Camera Control Mod
+
+More Japanese translation textures thanks to work by "LINK"
+
+Updated Shader presets (Henriko Ultra 6.0 and N64 Style 2.0!)
+
+And many miscellaneous changes and improvements.
+
+1.7.0 (2022-12-01):
+
+Huge update with 180+ new textures
+
+New kokiri forest textures
+
+New castle town + Temple of Time textures
+
+Overhauled Hyrule Castle + Courtyard textures
+
+Further overhauled Link tunics
+
+New 4K tall grass
+
+Overhauled Epona and other horses
+
+Improved Japanese translation thanks to work by [Tomoki Sato ("LINK")](https://twitter.com/LINK_genkaiya)
+
+(WIP) New UI display in 4K
+
+And many miscellaneous changes and improvements.
+
+​
+
+1.6.0 (2022-10-01):
+
+80+ new textures covering both UI, environment, various fauna, animals and more.
+
+New water textures with seam fixes
+
+New tunic texture (W.I.P)
+
+New bridge textures
+
+Upgraded ghoma textures
+
+New tree, flowers, leaves and other plant textures.
+
+Many miscellaneous changes and improvements
+
+​
+
+1.5.0 (2022-08-01):
+
+Zora's Domain has (finally) been overhauled completely!
+
+Zora's Fountain has been overhauled, as well!
+
+Zora's River has been upgraded too. Including grass, cliff sides, flowers and foliage, sand and rope bridges.
+
+Gerudo Desert and the Desert Colossus areas have been revamped!
+
+The Fire Temple has received it's first new textures!
+
+The Dead Hand is now even scarier! (The teeth are longer, the eyes are darker and it's more bloody as well)
+
+A majority of pushable blocks are now in 4K!
+
+Temple of Time has been upgraded again, again!
+
+The Forest Temple has been overhauled!
+
+And tons of other miscellaneous updates and changes, like updated textures for Adult Link's tunics and leather straps. New textures for stars in the sky at night, enhanced fire effects and some new HD minimaps.
+
+​
+
+1.4.2 (2022-04-01):
+
+Dodongo's Cavern complete overhaul- Nearly all textures have been remade in native 4K!
+
+Death Mountain has been overhauled, as well- most of the environment textures have been replaced with new ones. This also includes things like climbable walls, flags etc.
+
+Remade pause menu UI- The pause menu, alongside several of it's buttons and banners, have been remade from scratch!
+
+New textures for floor switches, pushable blocks and ladders.
+
+Tons of miscellaneous updates and changes... like the clouds having visible seams in the adult timeline and new more fitting textures for rocks scattered across the overworld. 
+
+​
+
+1.4.1 (2022-01-01):
+
+Shadow Temple 4K overhaul with many new 4K textures, including the blood from the original N64 version!
+
+New Hylian Shield texture with fixed fat triforce emblem
+
+4K Torches, Doors, Wooden Boxes and more
+
+Further upgraded Hyrule Field
+
+Kakariko Village upgraded with new handmade building textures, remade stairs, stone walls etc.
+
+Improved title screen textures
+
+Improved 60 FPS on PAL (European version) with an in-game toggle
+
+Improved shaders and configuration settings
+
+​
+
+1.4.0 (2021-10-31):
+
+Bottom of the Well has been overhauled in 4K, and the blood present in the original N64 version has returned as well!
+
+The title screen has been re-textured and is no longer using the old low quality textures from previous versions
+
+4K Pots, Deku Sticks and more!
+
+Properly fixed cloud seams!
+
+The original Fire Temple music is back (with chanting)!
+
+"NAVI" text no longer displays constantly!
+
+Upgraded Link's home! Including the random piles of straw and rope bundles laying about
+
+Preparations for major upgrades and new features going forward...
+
+Updated configuration and shader setup
+
+Updated MacOS instructions
+
+​
+
+1.3.2 (2021-07-16):
+
+4K user interface is nearing completion, having been made completely from scratch! Misc. menus are being completed one at a time.
+
+20+ updated textures in Hyrule Field
+
+Misc. new 4K textures including clouds, trees, grass, vines etc.
+
+Gerudo Valley makeover has begun- still early W.I.P
+
+4K area texts!
+
+HD sun flares, initial save game screen etc.
+
+Simplified 60 FPS: Just hold 'R' on your controller to temporarily disable 60 FPS before and during segments of the game that are difficult / impossible due to 60 FPS quirks.
+
+Many bugs and glitches have been fixed!
+
+Minor changes and improvements all over!
+
+​
+
+1.3.1 (2021-05-16):
+
+Over 80 new textures, coving both environment, UI, characters and more!
+
+Further improved 4K user interface. Buttons, icons, text and menus have been partially or completely remade from scratch! More of the interface will get completed in subsequent updates.
+
+HD maps!
+
+4K flowers and foliage
+
+Lake Hylia revamp (oversaw the whole area again, remade textures and added new ones)
+
+Kakariko Village revamp (Signs, brick walls, pillars, roof tiles etc. remade from scratch)
+
+New sand textures in the Gerudo and Wasteland areas
+
+Misc. HD rocks, Vines etc.
+
+Improved 60 FPS support*
+
+Updated title screen to display the correct version.
+
+Minor changes and bug fixes.
+
+​
+
+1.3.0 (2021-02-16):
+
+New 4K User Interface, all menus are being completely redone from scratch in native 4K!
+
+Kokiri Forest overhaul, more than dousen completely remade textures
+
+4K Signs
+
+HD Eye Textures for over 30 NPCs
+
+Enhanced Shield Reflections
+
+New Tree Bark Textures
+
+Fixed "Stretched" Triforce on the Hylian Shield
+
+Improved Link textures
+
+60 FPS support! (Beta)
+
+​
+
+1.2.1 (2020-11-24):
+
+Multi-Language support! This includes German, French and Spanish.
+
+Selecting your game region is now way easier and less confusing than before
+
+ 
+
+New terrain textures in Hyrule Field, and new textures in Kakariko Village!
+
+MXAO has been fixed thanks to help from GRECCO#0720 on Discord, thank you!
+
+ 
+
+​
+
+1.2.0 (2020-10-15):
+
+Time time around I've focused on covering areas that previously had not been worked on at all. This includes;
+
+ Ice Cavern
+
+ The Bottom of the Well
+
+ Parts of some dungeons
+
+ Secrets areas in holes, etc.
+
+Added the ability to control the bottom touch screen using a gamepad or a controller!
+
+Added HD maps and minimaps
+
+Much simplified installation process with preset settings!
+
+​
+
+1.0.6 (2020-02-25):
+* Fixed the infamous rainbow / colored dots bug that plagued a majority of the textures from last update!
+* Likely fixed all texture corruption bugs by transferring the alpha bitmap from the original dumped textures over to the HD textures. Needs proper testing, please report to me if the jumbled textures/corrupted textures bug still occurs!
+* Minor fixes and changes
+* Added [alternate PS4 button layot (optional)
+
+​
+
+1.0.5b:
+* There is now an  optional PS4 Buttons Patch available thanks to the hard work by the users Spyro Chris and Elizabeth Pant. Thank you!
+* Minor bug fixes and changes.
+
+​
+
+1.0.5:
+
+* Many bug fixes and minor changes.
+* Fixed the “corrupted texture” bug for most textures, including the Master Sword Holster, the Water Temple and the Fire Temple, Zora King and more. If you find more textures with the corruption bug, please report to me on Discord.
+* Link’s face on the game-select screen is no longer glitched after the game is completed.
+* Gorons now have a higher resolution texture sheet (W.I.P)
+* Improved texture quality and sharpness on many of the textures.
+* Improved skin textures for multiple NPCs.
+
+​
+
+1.0.4:
+
+* Many bug fixes and minor changes.
+* Improved texture quality and sharpness on over 60 textures.
+* 28 new HD textures have been added, a majority of them are dungeon related!
+* Ganon's textures are no longer glitched!
+* All 7 tree types have new textures
+
+​
+
+1.0.3:
+
+* Various bug fixes and changes. Including fixes for the Sheikah stone textures and the chest textures.
+* Over 30 re-worked textures for improved quality.
+
+​
+
+1.0.2:
+
+* Minor update with various changes and improvements. Text is now much clearer and the title screen has been slightly updated as well.
+* Updated download link to make downloading the texture pack as easy as possible.
+
+​
+
+1.0.1:
+
+* Added over 100 new textures.
+* Roughly 50 hand edited textures, including various HUD elements.
+* Fixed an error where the title screen didn't show custom textures properly
+* Prepared texture pack for .dds BC7 support once emulators add support for it (smaller file size, same quality!)
+* Added a READ_ME file with installation instructions
+* Multiple NPCs' skin now render properly
+* Fixed an issue where certain textures only displayed a black texture
+* Improved quality of various textures
+
+​
+
+1.0:
+
+* Initial release.
