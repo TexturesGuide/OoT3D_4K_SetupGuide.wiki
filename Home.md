@@ -45,13 +45,7 @@ Now finally, enable the "Load Custom Textures" option inside the Graphics Settin
 
 No game assets, roms, keys or other game files are distributed with this texture pack, since that would be illegal. You need to get the game rom yourself. The legal way is to [dump the game yourself from your own 3DS or 2DS console](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html).
 
-​
-
-[​](https://www.henrikomagnifico.com/texture-packs)
-
-[Download](https://www.patreon.com/henrikomagnifico)
-
-​
+## Optional Addons:
 
 [Spanish UI Pack (1.4.2) (Optional)](https://drive.google.com/file/d/1wMXVg8XvKpfF9R5Lc1JSnbrth3N_sJhn/view?usp=sharing)
 
@@ -60,19 +54,11 @@ No game assets, roms, keys or other game files are distributed with this texture
 (By Ryan Waldroop)
 [Download PS4 Buttons Patch 1.4.0 (Normal 3DS Layout) (Optional)](https://drive.google.com/file/d/1ezY1lBUWuajiH_wR2lw4JeCOAKewZ5ng/view?usp=sharing)
 
-​
-
-[If you want, become a Patron to support the continued d](https://www.patreon.com/henrikomagnifico)[evelopment of the texture packs and get all my texture pack updates 2 months early, as well as access to other benefits like priority 24/7 sup](https://www.patreon.com/henrikomagnifico)[port, beta features, 4K video backgrounds, original music and mo](https://www.patreon.com/henrikomagnifico)[re!](https://www.patreon.com/henrikomagnifico)
-
-https://www.patreon.com/henrikomagnifico
-
-​
 
 ## Optional Setups (recommended):
 
 There are a few optional setups which have not / can not be enabled by default for various reasons. They are highly recommended, and you should consider following these instructions to add these features to get the best experience possible!
 
-​​
 
 ## Make the bottom touch screen navigable using a controller (highly recommended):
 
