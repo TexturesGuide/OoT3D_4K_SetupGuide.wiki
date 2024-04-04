@@ -44,7 +44,7 @@ Now finally, enable the "Load Custom Textures" option inside the Graphics Settin
 
 ## How do I get the game rom?
 
-No game assets, roms, keys or other game files are distributed with this texture pack, since that would be illegal. You need to get the game rom yourself. The legal way is to dump the game yourself from your own 3DS or 2DS console (you can easily find how to do this by looking it up).
+No game assets, roms, keys, emulators or other associated files are distributed with this texture pack for legal reasons. You need to provide the game rom yourself if you wish to emulator the game. The conventionally legal way is to dump the game rom yourself from your own 3DS or 2DS console (you can easily find more information about this subject online).
 
 ## Optional Addons:
 
@@ -65,7 +65,8 @@ There are a few optional setups which have not / can not be enabled by default f
 
 You can set up the bottom touch screen to respond to button presses from the controller, to make opening things like the inventory and gear screens, and accessing the I and II buttons a lot easier. [This video around the 3:10 mark shows how to do this in the input binding section.](https://youtu.be/VKr8TzOj1mo?si=4_3zsYuM2-RjVG83&t=191)
 
-​
+​## Set a custom emulator icon (highly recommended)
+You can easily replace the icon of any program you wish using a freeware tool called "ResourceHacker". It's old, and the website feels a bit sketchy, but the tool is clean and works really well. Simple start the tool and load the .exe you want to replace the icon for inside the tool, then navigate to the "Icon" folder, and right click the icon in the list (or several, if there are multiple). Select "replace icon" and select the icon (.ico, you can convert a .png into a .ico file for free using a plethora of free online tools out there) on your PC you want to use. Then save! Just because I'm cool like that, [here's an icon I've made myself you can use which has an appropriate theme](https://drive.google.com/drive/folders/17flbmD-ttUo0F6nMRs5yypOXp8Qa25Wy?usp=sharing).
 
 ## Switch between the bottom and top screens using a button on your controller (highly recommended):
 
