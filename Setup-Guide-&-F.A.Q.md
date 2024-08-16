@@ -120,7 +120,7 @@ It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store
 **Here is some important information about using Lossless Scaling to get higher FPS:**
 
 * **Artifacts may appear** when there is lots of sudden camera movements on screen.
-* **The tool costs .99 on Steam** (a price worth paying in my opinion, since it works for any game)
+* **The tool costs $6.99 on Steam** (a price worth paying in my opinion, since it works for any game)
 * It is **only available on Windows**, and does not work on Linux or MacOS currently.
 * **A somewhat modern GPU is required**, preferably an RTX or recent AMD GPU.
 
