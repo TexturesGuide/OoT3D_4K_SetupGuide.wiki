@@ -115,9 +115,17 @@ Next, just follow the included instructions that come with the HD HUD Overlay Ut
 
 ## How do I set up 60 FPS?
 
-[Follow the video guide here. However, keep in mind that 60 FPS is still in early development and contains several bugs. It is not recommended for regular playthroughs yet unless you're willing to deal with said bugs!](https://www.youtube.com/watch?v=VKr8TzOj1mo)
+It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/), a tool which can be bought on Steam (I'm not sponsored by them, but I like the tool). It can interpolate frames in-game to give the appearance of 60 fps or higher, without any of the drawbacks of a cheat code or patch. **There will be NO game breaking bugs or glitches using lossless scaling, as it's only active a post processing effect.**
 
-​
+**Here is some important information about using Lossless Scaling to get higher FPS:**
+
+* **Artifacts may appear** when there is lots of sudden camera movements on screen.
+* **The tool costs .99 on Steam** (a price worth paying in my opinion, since it works for any game)
+* It is **only available on Windows**, and does not work on Linux or MacOS currently.
+* **A somewhat modern GPU is required**, preferably an RTX or recent AMD GPU.
+
+Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
+
 
 ## Why is the game crashing / freezing on startup or after a while?
 
