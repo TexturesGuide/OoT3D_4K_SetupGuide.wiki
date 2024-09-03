@@ -6,8 +6,11 @@
 2. Next, **copy ALL the files and subfolders** from the **0004000000033500** folder in the texture pack directory inside the _**user > load > textures**_ folder, into the **_custom textures directory_** for the game for your own region version, which you can access by opening up the emulator and right clicking on the game in the games list > "**Open Custom Textures Location**". This folder's name varies by region, and the numbers at the end define your region version. To clarify: ALL folders inside YOUR region version's folder MUST be copied over to ensure that everything will work properly, this includes the _**pack.json**_ file nested inside one of the folders inside the load folder itself. It's crucial, too.
 
 You can tell which version you're using by the folder name of your custom textures directory;
+
 **Japanese Version = 0004000000033400**
+
 **USA/NTSC Version = 0004000000033500**
+
 **PAL/European version = 0004000000033600**
 
 3. Once the files have been copied over, make sure to enable "**Load Custom Textures**" in the **Graphics Settings > Advanced tab**, or else the custom textures won't load.
