@@ -1,15 +1,31 @@
 ## Installation:
 
 ### If you're on Windows, Mac or Linux:
-Manually download a 3ds emulator for your operating system. Then run the emulator and add your game rom directory so that the game appears in the games list. Next, copy the .PNG files from the load folder inside the user folder in the texture pack directory into the custom textures directory for the game, which you can access by opening up the emulator and right clicking on the game in the games list > "Open Custom Textures Location". Once the files have been copied over, make sure to enable "Load Custom Textures" in the Graphics Settings > Advanced tab, or else the custom textures won't load. Then set the "Internal Resolution" in the Graphics Settings to a higher value than the default 1x (start with 2x and increase from there, if it starts to lag lower the internal resolution again). Also make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start. Lastly, you need to bind your controller inside of the Controller Settings (this differs depending on which controller you're using, so you need to set the bindings manually to which ever way fits your play-style the best!).
+1. Manually download a 3ds emulator for your operating system. For various reasons I'm not going to tell you which one is the best or where to get one, but a simple search will grant you plenty of results. Once that's done, run the emulator and add your game rom directory to it so that the game appears in the games list.
 
+2. Next, **copy ALL the files and subfolders** from the **0004000000125500** folder in the texture pack directory inside the _**user > load > textures**_ folder, into the **_custom textures directory_** for the game for your own region version, which you can access by opening up the emulator and right clicking on the game in the games list > "**Open Custom Textures Location**". This folder's name varies by region, and the numbers at the end define your region version. To clarify: ALL folders inside YOUR region version's folder MUST be copied over to ensure that everything will work properly, this includes the _**pack.json**_ file nested inside one of the folders inside the load folder itself. It's crucial, too.
 
-If you are playing the PAL (European) or JAP (Japanese) version of the game, you must also rename the textures folder to its proper game ID: Inside of the texture pack folder, navigate to _\user\load\textures\_ (right click the game in the games list > "Open Custom Texture Location") and copy all the files inside of _0004000000033500_ into either 0004000000033400 (japanese version) or 0004000000033600 (European / PAL version).
+You can tell which version you're using by the folder name of your custom textures directory;
+**Japanese Version = 0004000000033400**
+**USA/NTSC Version = 0004000000033500**
+**PAL/European version = 0004000000033600**
+
+3. Once the files have been copied over, make sure to enable "**Load Custom Textures**" in the **Graphics Settings > Advanced tab**, or else the custom textures won't load.
+
+4. Next, set the "**Internal Resolution**" in the Graphics Settings to **a higher value than the default 1x** (start with 2x and increase from there, if it starts to lag lower the internal resolution again).
+
+5. You must also make sure to _**DISABLE "Preload custom textures" in the emulator's Graphics Settings**_, since it's known to cause issues with custom textures and might cause stability problems or even crashes.
+
+6. Lastly, you need to **bind your controller inside of the Controller Settings** (this differs depending on which controller you're using, so you need to set the bindings manually to which ever way fits your play-style the best. It's very easy to set this up in the input settings of most emulators, usually also with an "Auto Map" feature which binds the inputs automatically for you).
+
+7. Enjoy!
+
 
 IMPORTANT: If you want to bind the bottom touch screen to buttons on your controller, MAKE SURE to enable "Use button mapping" inside of the emulator Controls menu > Motion / Touch..., or else the bottom touch screen won't respond to any button inputs! That's it, enjoy!
 
-NO GAME ROM, EMULATORS OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. DO NOT ASK FOR THEM HERE OR ON DISCORD, OR YOU WILL BE MUTED.
-​
+**NO GAME ROM, EMULATORS OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. DO NOT ASK FOR THEM HERE OR ON DISCORD, OR YOU WILL BE MUTED.**
+
+
 ### For SteamDeck users:
 The installation is slightly different, and there are two alternate ways to do it (one is a fair bit simpler than the other):
 
