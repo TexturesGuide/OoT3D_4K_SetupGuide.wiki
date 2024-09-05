@@ -145,8 +145,7 @@ It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store
 
 Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
 
-_Recommended settings in Lossless Scaling:_
-![](https://imgur.com/a/pDZFLHn)
+_Recommended settings in Lossless Scaling:_ [https://imgur.com/a/pDZFLHn](https://imgur.com/a/pDZFLHn)
 
 ## Why is the game crashing / freezing on startup or after a while?
 
