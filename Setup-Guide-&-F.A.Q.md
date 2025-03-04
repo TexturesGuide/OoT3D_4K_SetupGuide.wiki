@@ -69,12 +69,10 @@ No game assets, roms, keys, emulators or other associated files are distributed 
 
 ## Optional Addons:
 
-[Spanish UI Pack (1.4.2) (Optional)](https://drive.google.com/file/d/1wMXVg8XvKpfF9R5Lc1JSnbrth3N_sJhn/view?usp=sharing)
-
-[Download PS4 Buttons Patch 1.4.0d (PS4 Layout) (Optional)](https://drive.google.com/file/d/1PkINNjdl2ZuYgjFj7Aw_nHk9H4ekxu7Y/view?usp=sharing)
+[Download PS4 Buttons Patch 1.4.0d (PS4 Layout) (Optional - OUTDATED, WILL NOT WORK ON RECENT VERSIONS OF THE PACK!)](https://drive.google.com/file/d/1PkINNjdl2ZuYgjFj7Aw_nHk9H4ekxu7Y/view?usp=sharing)
 
 (By Ryan Waldroop)
-[Download PS4 Buttons Patch 1.4.0 (Normal 3DS Layout) (Optional)](https://drive.google.com/file/d/1ezY1lBUWuajiH_wR2lw4JeCOAKewZ5ng/view?usp=sharing)
+[Download PS4 Buttons Patch 1.4.0 (Normal 3DS Layout - OUTDATED, WILL NOT WORK ON RECENT VERSIONS OF THE PACK!) (Optional)](https://drive.google.com/file/d/1ezY1lBUWuajiH_wR2lw4JeCOAKewZ5ng/view?usp=sharing)
 
 
 ## Optional Setups (recommended):
