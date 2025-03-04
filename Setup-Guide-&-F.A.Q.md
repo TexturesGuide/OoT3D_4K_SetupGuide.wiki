@@ -82,9 +82,31 @@ No game assets, roms, keys, emulators or other associated files are distributed 
 There are a few optional setups which have not / can not be enabled by default for various reasons. They are highly recommended, and you should consider following these instructions to add these features to get the best experience possible!
 
 
-## Make the bottom touch screen navigable using a controller (highly recommended):
+## Optional Make the bottom touch screen navigable using a controller (highly recommended):
 
 You can set up the bottom touch screen to respond to button presses from the controller, to make opening things like the inventory and gear screens, and accessing the I and II buttons a lot easier. [This video around the 3:10 mark shows how to do this in the input binding section.](https://youtu.be/VKr8TzOj1mo?si=4_3zsYuM2-RjVG83&t=191)
+
+## Optional - Install ReShade for advanced post processing and effects:
+It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customisation and further improved visuals and post processing in the game.
+
+**>>>>> WHATEVER YOU DO: DO NOT UPDATE RESHADE, EVEN WHEN IT ASKS YOU TO. THINGS WILL DEFINITELY BREAK IF YOU DO! <<<<<<<<<<**
+
+> To install Reshade Vulkan, double click the included ReShade_Setup_Addon.exe and select your 3ds emulator .exe, wherever you have installed it. Then click "Next".
+
+> Then, select "Vulkan" in the list of rendering APIs. OpenGL or DirectX will not work, as the emulators use Vulkan for their rendering.
+
+> Click "Next" on the next pages and let it download and install the necessary shaders. This should only take a few seconds.
+
+> Once it's done, click "Finish" and restart your emulator emulator. That's all you need to do!
+- A "Reshade Press 8 to Configure Reshade" popup should appear in the top left corner when you start the game, that's how you know it's working. If pressing "8" does nothing, then it means Reshade has not been installed properly or its missing the preset configs included with the pack (Reshade.ini).
+
+> With Reshade installed, you can press "8" on your keyboard at any time to open up the Reshade menu. There you can customise the look of the game to your heart's content!
+
+> You can check / uncheck shaders in the list of available shaders in the "Home" tab. You can also select one of several included presets at the top, including one that looks 
+> more like the original N64 version.
+- By default, this will be the "HenrikoMagnifico_Ultra" shader preset.
+
+> To edit specific shader parameters, you MUST disable "Performance Mode" in the bottom right corner of the Reshade menu. This will have a slight impact on performance, but it will let you customise every shader individually.
 
 ## Set a custom emulator icon (highly recommended):
 
