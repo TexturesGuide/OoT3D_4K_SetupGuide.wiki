@@ -87,6 +87,8 @@ You can set up the bottom touch screen to respond to button presses from the con
 ## Optional - Install ReShade for advanced post processing and effects:
 It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customisation and further improved visuals and post processing in the game.
 
+**NOTE: ReShade does NOT currently work if you have an AMD Graphics Card and you select the "Vulkan" version when installing due to a driver bug. You MUST select "DirectX 12" when installing ReShade if you're on AMD, or else it will crash on startup.**
+
 **>>>>> WHATEVER YOU DO: DO NOT UPDATE RESHADE, EVEN WHEN IT ASKS YOU TO. THINGS WILL DEFINITELY BREAK IF YOU DO! <<<<<<<<<<**
 
 > To install Reshade Vulkan, double click the included ReShade_Setup_Addon.exe and select your 3ds emulator .exe, wherever you have installed it. Then click "Next".
@@ -105,6 +107,8 @@ It is highly recommended that you install Reshade (The Vulkan version), since it
 - By default, this will be the "HenrikoMagnifico_Ultra" shader preset.
 
 > To edit specific shader parameters, you MUST disable "Performance Mode" in the bottom right corner of the Reshade menu. This will have a slight impact on performance, but it will let you customise every shader individually.
+
+**AGAIN; I MUST NOTE: ReShade does NOT currently work if you have an AMD Graphics Card and you select the "Vulkan" version when installing due to a driver bug. You MUST select "DirectX 12" when installing ReShade if you're on AMD, or else it will crash on startup.**
 
 ## Set a custom emulator icon (highly recommended):
 
