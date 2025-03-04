@@ -130,7 +130,9 @@ Next, just follow the included instructions that come with the HD HUD Overlay Ut
 
 ## Frequently Asked Questions (FAQ):
 
+## Does this project support SoH?
 ​
+No, unfortunately. The reasons why I cannot support SoH is a combination of technical and legal limitations which intertwine. On the technical side, it's not a simple port to get my textures to work on SoH, since SoH is based on the N64 version and my textures are made for the 3DS version, which has completely different models and UV-mapping (for the most part) compared to the N64 version. Most of my textures would need to be either heavily modified or recreated from scratch to work with the N64 version's models, and even then it wouldn't look very good since the N64 models are so low quality that the textures would look out of place. I'm aware that there's a port of 3DS models to SoH as well, and whereas I find it quite cool, it unfortunately relies on piracy to work- since the 3ds models have been directly ripped and are getting distributed for that project to work. With 3DS emulation on the other hand, the user is required to obtain the game's files themselves, which is legal to do using a modded 3DS system. There are some other reasons as well, such as the 3DS version having more advanced (and better looking) lighting and effects than the N64 version, and the fact that it also supports Android. Is it still possible I might port my pack over in the future? Yes, but only if these blockages get resolved first. One scenario that could work would be if the creator of the 3DS port made a tool to extract the models from the 3DS rom on the user's end instead of distributing the models directly, as well as if someone started working on a more advanced lighting engine for SoH.
 
 ## How do I set up 60 FPS?
 
