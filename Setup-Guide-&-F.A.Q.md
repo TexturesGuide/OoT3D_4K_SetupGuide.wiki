@@ -171,7 +171,7 @@ It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store
 
 Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
 
-_Recommended settings in Lossless Scaling:_ [https://imgur.com/a/pDZFLHn](https://imgur.com/a/pDZFLHn)
+_Recommended settings in Lossless Scaling:_ [https://i.imgur.com/OOPonnc.png](https://i.imgur.com/OOPonnc.png)
 
 **When Lossless Scaling is started, make sure that the "Scale" button is pressed and says "Upscaling" (when you press it it'll count down from 5 to 0, then start the effect).**
 
