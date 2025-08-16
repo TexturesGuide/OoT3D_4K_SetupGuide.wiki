@@ -13,6 +13,10 @@ You can tell which version you're using by the folder name of your custom textur
 
 **PAL/European version = 0004000000033600**
 
+**This is what the correct folder structure should look like after you've copied the files**, with the included **pack.json** as the example;
+
+_[Emulator Directory]/Load/Textures/000400000033X00/pack.json_
+
 3. Once the files have been copied over, make sure to enable "**Load Custom Textures**" in the **Graphics Settings > Advanced tab**, or else the custom textures won't load.
 
 4. Next, set the "**Internal Resolution**" in the Graphics Settings to **a higher value than the default 1x** (start with 2x and increase from there, if it starts to lag lower the internal resolution again).
