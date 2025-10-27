@@ -62,22 +62,25 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 > If you're unable to set 3840x2160 as your output resolution, or if the option isn't available in the list of available resolutions, you might need to manually add 3840x2160 as an option. This is easiest done using your graphics card control panel (if you know how to do this, you can do that), or you can use a free program called [Custom Resolution Utility](https://customresolutionutility.net/), which lets you do the same thing (Windows only). Just add "3840x2160 @ 60 Hz" or "3840x2160 @ 30 Hz" to the list of available resolutions on your monitor, and you should then be able to select it from the list of resolutions in the Windows display settings menu.
 ![alt](https://i.imgur.com/IMZ5XeB.png)
 
-5. Next, install and open up [OBS](https://obsproject.com/) and import the included Scene Collection that's in the .zip you downloaded earlier, through the top hotbar in OBS. Make sure that is is also selected.
+7. Next, install and open up [OBS](https://obsproject.com/) and import the included Scene Collection that's in the .zip you downloaded earlier, through the top hotbar in OBS. Make sure that is is also selected.
 
 ![alt](https://i.imgur.com/jQ7vtvg.png)
 
-> A scene called "OOT3D4K_User_Interface_Scenes (4K) (Version Number)" should be imported, alongside a couple of window sources.
+> A scene called "OOT3D4K_User_Interface_Scenes (4K) (Version Number)" should be imported, alongside a couple of window sources. Your OBS should now look very similar to this;
+
+![alt](https://i.imgur.com/mDVkokV.png)
+
+8. Next, open up OoT3D in your emulator.
 
 
-6. Next, open up OoT3D in your emulator.
+9. **Now comes an important part:** _While the game is running in the background_, open up OBS. Double click each of the 'Window Sources' (i.e. The ones called "Y_Item_GameView", "X_Item_GameView", "Game Window" etc.) and MAKE SURE that the Window sources are set to your emulator's window '.exe' process in the list of running processes. After you have done this with all the window sources, the game should be visible in OBS (although it won't display correctly).
 
 
-7. **Now comes an important part:** _While the game is running in the background_, open up OBS. Double click each of the 'Window Sources' (i.e. The ones called "Y_Item_GameView", "X_Item_GameView", "Game Window" etc.) and MAKE SURE that the Window sources are set to your emulator's window '.exe' process in the list of running processes. After you have done this with all the window sources, the game should be visible in OBS (although it won't display correctly).
+10. In **OBS > Settings > Video**, set both **resolutions to 3840x2160 and the frame rate to 60 or 30** (either frame rate will work, OoT3D is a 30 fps game).
+
+![alt](https://i.imgur.com/9HJcHD8.png)
 
 
-
-9. In OBS, if it's not automatic, open all the "sources" inside of the scene and select the window source window to be the game window (Citra).
-10. In OBS > Settings > Video, set both resolutions to 3840x2160 (or 2560x1440, if that's your resolution) and the frame rate to 60 or 30 (both will work).
 11. Configure your inputs in Citra to work.
 12. In OBS, right click the video preview in the middle of the screen and select "Fullscreen projection" > The screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
 
