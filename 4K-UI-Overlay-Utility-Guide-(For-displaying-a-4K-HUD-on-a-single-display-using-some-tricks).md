@@ -35,12 +35,14 @@ But first, there are some **pre-requisites** for this method you need to be awar
 Follow these steps:
 ================================================
 
-1. Make sure that you have the texture pack installed and working Citra normally.
+0. Make sure you meet the pre-requisites above, and that your display is set to 4K output resolution.
+
+1. Make sure that you have the regular version of the texture pack installed and working in your emulator normally first. The download further down on this page does *not* include the texture pack itself, only a few modified textures for this UI overlay method to work better with chroma-keying.
 1b. Copy and paste the included "user" folder into your texture pack folder (in the same place as the existing "user" folder is located). Select "overwrite" when it asks.
 
 2.
-In Citra, IF you are using the 4K version of the UI patch ONLY:
-> set the "View" > "Screen Layout" to "Side by side". << VERY IMPORTANT!
+With your emulator program running:
+> set the "View" > "Screen Layout" to "Side by side" in the top bar settings. # << VERY IMPORTANT!
 
 2.
 In Citra, IF you are using the 1440p version of the UI patch ONLY:
