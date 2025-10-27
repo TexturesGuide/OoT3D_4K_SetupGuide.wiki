@@ -47,7 +47,7 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 >This is where my texture pack should be installed already, if you've followed the previous instructions.
 
 4. From the .zip you downloaded in Step 2, open the "Modified Textures" folder and **copy the "UI" folder into your Custom Textures Location folder**. There should already be a folder named "UI" in the same location, so when it asks if you want to overwrite existing files, click "Yes."
-
+> STOP RIGHT HERE: Start the game and check if the bottom screen menu in-game has a magenta or pink background (during gameplay, when you're able to control Link). If the background is NOT magenta or pink, then one of the previous steps were not followed correctly. Check that you have placed the files in the correct location!
 
 5. In your 3DS emulator:
 **Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. << VERY IMPORTANT!**
