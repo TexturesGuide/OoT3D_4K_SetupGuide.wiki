@@ -31,8 +31,9 @@ But first, there are some **pre-requisites** for this method you need to be awar
 * You need my special **4K UI Overlay Custom Textures** for the user interface in 4K (download them further down), which have been modified to work best for this method in particular. It uses a strong magenta / pink color in some parts of the menus which allows for easier and cleaner masking using chroma-keying in OBS, which this method relies on. **Don't freak out if some of the menus look magenta, that's normal when using this method.**
 * The **OBS Scene Collection** I have created, which is provided alongside the required modified custom textures, in the same .zip file. Again, this preset assumes that your monitor or TV is currently set to 4K and will not work unless that is the case.
 
-================================================
-Follow these steps:
+## =====================
+## Follow these steps:
+## =====================
 
 0. **Make sure you meet the pre-requisites above**, and that your **display is set to 4K (3840x2160) output resolution**.
 
