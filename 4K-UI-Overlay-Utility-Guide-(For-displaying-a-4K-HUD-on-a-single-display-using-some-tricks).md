@@ -6,7 +6,11 @@ I've received lots of requests from people for a way to display the HUD (rupees,
 
 ![alt](https://i.imgur.com/pbxGGaS.jpeg)
 
+![alt](https://i.imgur.com/KMRYS9T.jpeg)
 
+![alt](https://i.imgur.com/YlwuE8m.jpeg)
+
+![alt](https://i.imgur.com/d9ldx9O.jpeg)
 
 ## How does this work?
 In short, this method uses chroma-keying (color masking) in third party software, OBS (Open Broadcasting Software), to mask out and overlay various UI elements from the bottom screen of the game to the top one. Basically copy-pasting the UI from the bottom screen to the top screen, which means you can play the game with only the top screen in fullscreen with no need to switch to the bottom screen as frequently (you still need to access it for some menus and item swaps, but it's not strictly necessary and the bottom screen can still be navigated using only a controller at any time). This setup means your game will be running in fullscreen in the background, while OBS captures the game's display output in the background and renders it in its own window, where the masked out UI elements get overlaid on top of. You can then set the OBS window to fullscreen, and use that as your primary game window for actually playing the game. There is no noticeable input lag with this method, however it is a bit more resource intensive than playing the game on it's own, so keep that in mind before you decide to try this method.
