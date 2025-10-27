@@ -46,7 +46,7 @@ But first, there are some **pre-requisites** for this method you need to be awar
 **Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. << VERY IMPORTANT!**
 
 
-4. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to output a 4K signal.
+4. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to believe the display is running at 4K.
 
 
 > If you're unable to set 3840x2160 as your output resolution, or if the option isn't available in the list of available resolutions, you might need to manually add 3840x2160 as an option. This is easiest done using your graphics card control panel (if you know how to do this, you can do that), or you can use a free program called [Custom Resolution Utility](https://customresolutionutility.net/), which lets you do the same thing (Windows only). Just add "3840x2160 @ 60 Hz" or "3840x2160 @ 30 Hz" to the list of available resolutions on your monitor, and you should then be able to select it from the list of resolutions in the Windows display settings menu.
