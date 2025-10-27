@@ -63,10 +63,11 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 ![alt](https://i.imgur.com/IMZ5XeB.png)
 
 5. Next, install and open up [OBS](https://obsproject.com/) and import the included Scene Collection that's in the .zip you downloaded earlier, through the top hotbar in OBS.
+
 ![alt](https://i.imgur.com/jQ7vtvg.png)
 
 
-7. A scene called "OOT3D4K_User_Interface_x.x" should be imported, alongside a couple of window sources.
+7. A scene called "OOT3D4K_User_Interface_Scenes (4K) (Version Number)" should be imported, alongside a couple of window sources.
 8. Next, open up OOT in Citra. Make it fullscreen.
 9. In OBS, if it's not automatic, open all the "sources" inside of the scene and select the window source window to be the game window (Citra).
 10. In OBS > Settings > Video, set both resolutions to 3840x2160 (or 2560x1440, if that's your resolution) and the frame rate to 60 or 30 (both will work).
