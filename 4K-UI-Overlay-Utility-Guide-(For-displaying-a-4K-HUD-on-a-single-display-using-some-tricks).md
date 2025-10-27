@@ -35,16 +35,20 @@ But first, there are some **pre-requisites** for this method you need to be awar
 Follow these steps:
 ================================================
 
-0. Make sure you meet the pre-requisites above, and that your display is set to 4K output resolution.
+0. **Make sure you meet the pre-requisites above**, and that your **display is set to 4K (3840x2160) output resolution**.
+
 
 1. Make sure that you have the regular version of the texture pack installed and working in your emulator normally first. The download further down on this page does *not* include the texture pack itself, only a few modified textures for this UI overlay method to work better with chroma-keying.
 1b. Copy and paste the included "user" folder into your texture pack folder (in the same place as the existing "user" folder is located). Select "overwrite" when it asks.
 
-2.
-In your 3DS emulator:
+
+2. In your 3DS emulator:
 **Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. << VERY IMPORTANT!**
 
+
 3. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to output a 4K signal.
+
+
 3a. If you're unable to set 3840x2160 as your output resolution, or if the option isn't available in the list of available resolutions, you might need to manually add 3840x2160 as an option. This is easiest done using your graphics card control panel (if you know how to do this, you can do that), or you can use a free program called [Custom Resolution Utility](https://customresolutionutility.net/), which lets you do the same thing (Windows only). Just add "3840x2160 @ 60 Hz" or "3840x2160 @ 30 Hz" to the list of available resolutions on your monitor, and you should then be able to select it from the list of resolutions in the Windows display settings menu.
 4. In the Windows display settings, set your resolution to 3840x2160 or 2560x1440, on your display.
 5. Next, open OBS and import the included scene collection that came with these instructions through the top hotbar in OBS.
