@@ -33,7 +33,6 @@ But first, there are some **pre-requisites** for this method you need to be awar
 
 ================================================
 Follow these steps:
-================================================
 
 0. **Make sure you meet the pre-requisites above**, and that your **display is set to 4K (3840x2160) output resolution**.
 
