@@ -29,7 +29,7 @@ But first, there are some **pre-requisites** for this method you need to be awar
 > _If you have an ADM or NVIDIA graphics card, then setting the resolution higher than your monitor supports in your graphics card control panel will work with this setup, and should produce great looking results. Basically, you need to force Windows to display the operating system in 4K for this method to work._
 * **OBS** (download it from the OBS website: https://obsproject.com/)
 * You need my special **4K UI Overlay Custom Textures** for the user interface in 4K (download them further down), which have been modified to work best for this method in particular. It uses a strong magenta / pink color in some parts of the menus which allows for easier and cleaner masking using chroma-keying in OBS, which this method relies on. **Don't freak out if some of the menus look magenta, that's normal when using this method.**
-* The **OBS Scene Collection** I have created, which is provided alongside the custom textures. Again, this preset assumes that your monitor or TV is currently set to 4K and will not work unless that is the case.
+* The **OBS Scene Collection** I have created, which is provided alongside the required modified custom textures, in the same .zip file. Again, this preset assumes that your monitor or TV is currently set to 4K and will not work unless that is the case.
 
 ================================================
 Follow these steps:
@@ -41,15 +41,11 @@ Follow these steps:
 1b. Copy and paste the included "user" folder into your texture pack folder (in the same place as the existing "user" folder is located). Select "overwrite" when it asks.
 
 2.
-With your emulator program running:
-> set the "View" > "Screen Layout" to "Side by side" in the top bar settings. # << VERY IMPORTANT!
+In your 3DS emulator:
+> Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. # << VERY IMPORTANT!
 
-2.
-In Citra, IF you are using the 1440p version of the UI patch ONLY:
-> set the "View" > "Screen Layout" to "Large Screen". << VERY IMPORTANT!
-
-2. In Citra, IF you are using the 4K version of the UI patch ONLY:
-3. Next, in your graphics card control panel (for Nvidia GPUs this is the Nvidia Control Panel), set your resolution on your monitor to 4K. You may have to create a custom resolution for this that is 3840x2160 if it doesn't exist already.
+3. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to output a 4K signal.
+3a. If you're unable to set 3840x2160 as your output resolution, or if the option isn't available in the list of available resolutions, you might need to manually add 3840x2160 as an option. This is easiest done using your graphics card control panel (if you know how to do this, you can do that), or you can use a free program called [Custom Resolution Utility](https://customresolutionutility.net/), which lets you do the same thing (Windows only). Just add "3840x2160 @ 60 Hz" or "3840x2160 @ 30 Hz" to the list of available resolutions on your monitor, and you should then be able to select it from the list of resolutions in the Windows display settings menu.
 4. In the Windows display settings, set your resolution to 3840x2160 or 2560x1440, on your display.
 5. Next, open OBS and import the included scene collection that came with these instructions through the top hotbar in OBS.
 6. A scene called "OOT3D4K_User_Interface_x.x" should be imported, alongside a couple of window sources.
