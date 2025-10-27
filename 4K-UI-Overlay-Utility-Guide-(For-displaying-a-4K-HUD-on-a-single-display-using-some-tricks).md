@@ -85,8 +85,12 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 ![alt](https://i.imgur.com/9HJcHD8.png)
 
 
-11. Configure your inputs in Citra to work.
+11. Now, in your emulator, **Enable 'Fullscreen'** _(View > Fullscreen, or the hotkey 'F11' on your keyboard)_
+
+
 12. In OBS, right click the video preview in the middle of the screen and select "Fullscreen projection" > The screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
+
+![alt](https://i.imgur.com/Nqx3Kee.png)
 
 That's it! You should now have a user interface visible on-screen in game. If you have any questions, please ask on Discord.
 
