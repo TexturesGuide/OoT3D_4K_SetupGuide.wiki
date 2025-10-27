@@ -41,7 +41,7 @@ Follow these steps:
 1b. Copy and paste the included "user" folder into your texture pack folder (in the same place as the existing "user" folder is located). Select "overwrite" when it asks.
 
 2.
-> In your 3DS emulator:
+In your 3DS emulator:
 **Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. << VERY IMPORTANT!**
 
 3. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to output a 4K signal.
