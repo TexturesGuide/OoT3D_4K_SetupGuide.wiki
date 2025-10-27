@@ -39,27 +39,33 @@ But first, there are some **pre-requisites** for this method you need to be awar
 
 
 1. Make sure that you have the regular version of the texture pack installed and working in your emulator normally first. The download further down on this page does *not* include the texture pack itself, only a few modified textures for this UI overlay method to work better with chroma-keying.
-2. Copy and paste the included "user" folder into your texture pack folder (in the same place as the existing "user" folder is located). Select "overwrite" when it asks.
 
+2. Download the .zip archive from here which includes the Scene Collection for OBS, as well as the modified textures and a modified version of my 'Ultra' Reshade preset.
 
 3. In your 3DS emulator:
+Right click on OoT3D in your games list > "**Open Custom Textures Location**".
+>This is where my texture pack should be installed already, if you've followed the previous instructions.
+
+4. From the .zip you downloaded in Step 2, open the "Modified Textures" folder and **copy the "UI" folder into your Custom Textures Location folder**. There should already be a folder named "UI" in the same location, so when it asks if you want to overwrite existing files, click "Yes."
+
+
+5. In your 3DS emulator:
 **Set the "View" > "Screen Layout" to "Side by side" in the top bar settings. << VERY IMPORTANT!**
 
 
-4. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to believe the display is running at 4K.
+6. Next, in your Windows (or other operating system) Display Settings, set the output resolution on your display to 3840x2160 / 4K. This is REQUIRED for this to work. It does not matter if your display is not a 4K display, the important thing is that Windows (or your operating system) needs to believe the display is running at 4K.
 
 
 > If you're unable to set 3840x2160 as your output resolution, or if the option isn't available in the list of available resolutions, you might need to manually add 3840x2160 as an option. This is easiest done using your graphics card control panel (if you know how to do this, you can do that), or you can use a free program called [Custom Resolution Utility](https://customresolutionutility.net/), which lets you do the same thing (Windows only). Just add "3840x2160 @ 60 Hz" or "3840x2160 @ 30 Hz" to the list of available resolutions on your monitor, and you should then be able to select it from the list of resolutions in the Windows display settings menu.
 ![alt](https://i.imgur.com/IMZ5XeB.png)
 
-4. In the Windows display settings, set your resolution to 3840x2160 or 2560x1440, on your display.
 5. Next, open OBS and import the included scene collection that came with these instructions through the top hotbar in OBS.
-6. A scene called "OOT3D4K_User_Interface_x.x" should be imported, alongside a couple of window sources.
-7. Next, open up OOT in Citra. Make it fullscreen.
-8. In OBS, if it's not automatic, open all the "sources" inside of the scene and select the window source window to be the game window (Citra).
-9. In OBS > Settings > Video, set both resolutions to 3840x2160 (or 2560x1440, if that's your resolution) and the frame rate to 60 or 30 (both will work).
-10. Configure your inputs in Citra to work.
-11. In OBS, right click the video preview in the middle of the screen and select "Fullscreen projection" > The screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
+7. A scene called "OOT3D4K_User_Interface_x.x" should be imported, alongside a couple of window sources.
+8. Next, open up OOT in Citra. Make it fullscreen.
+9. In OBS, if it's not automatic, open all the "sources" inside of the scene and select the window source window to be the game window (Citra).
+10. In OBS > Settings > Video, set both resolutions to 3840x2160 (or 2560x1440, if that's your resolution) and the frame rate to 60 or 30 (both will work).
+11. Configure your inputs in Citra to work.
+12. In OBS, right click the video preview in the middle of the screen and select "Fullscreen projection" > The screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
 
 That's it! You should now have a user interface visible on-screen in game. If you have any questions, please ask on Discord.
 
