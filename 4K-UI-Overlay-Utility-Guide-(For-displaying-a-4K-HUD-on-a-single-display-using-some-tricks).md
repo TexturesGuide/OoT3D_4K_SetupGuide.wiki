@@ -4,13 +4,8 @@ I've received lots of requests from people for a way to display the HUD (rupees,
 
 **Using this method and my 4K textures, you can experience a truly immersive single-screen OoT3D experience with beautiful visuals!**
 
-<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-35-44" src="https://github.com/user-attachments/assets/a9788e93-5947-4ce8-827b-c668ccf0d555" />
+![alt](https://i.imgur.com/pbxGGaS.jpeg)
 
-<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-36-35" src="https://github.com/user-attachments/assets/571c309f-3e4c-443b-aaa0-7e3f322c4a72" />
-
-<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-37-37" src="https://github.com/user-attachments/assets/ae7803ae-0068-436e-86c4-fa8777b7e2cc" />
-
-<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-37-26" src="https://github.com/user-attachments/assets/a19cba4c-2cff-4fc7-a0c8-3262244a04a4" />
 
 
 ## How does this work?
