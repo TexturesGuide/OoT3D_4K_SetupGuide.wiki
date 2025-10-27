@@ -75,6 +75,10 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 
 9. **Now comes an important part:** _While the game is running in the background_, open up OBS. Double click each of the 'Window Sources' (i.e. The ones called "Y_Item_GameView", "X_Item_GameView", "Game Window" etc.) and MAKE SURE that the Window sources are set to your emulator's window '.exe' process in the list of running processes. After you have done this with all the window sources, the game should be visible in OBS (although it won't display correctly).
 
+![alt](https://i.imgur.com/OH9nHOJ.png)
+
+> Set the "Window" drop down selection to your emulator's .exe, like this.
+
 
 10. In **OBS > Settings > Video**, set both **resolutions to 3840x2160 and the frame rate to 60 or 30** (either frame rate will work, OoT3D is a 30 fps game).
 
