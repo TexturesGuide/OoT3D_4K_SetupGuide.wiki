@@ -18,9 +18,9 @@ In short, this method uses chroma-keying (color masking) in third party software
 **So let's get started!**
 But first, there are some **pre-requisites** for this method you need to be aware of, and it *is* a bit glitchy, so please don't expect perfect results!
 
-**================================================**
-**This is what you need:**
-**================================================**
+## =====================
+## Pre-Requisites:
+## =====================
 
 * **Windows is ideal for this setup**, but this should work on Linux / Mac as well (no guarantees however, I haven't tried it on those platforms). It will not work on Android.
 * A **relatively modern graphics card** that is able to run a display at 4K or higher (it does not need to be able to run the game in 4K, only the display)
