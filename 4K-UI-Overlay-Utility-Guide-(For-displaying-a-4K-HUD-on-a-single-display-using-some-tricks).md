@@ -4,6 +4,15 @@ I've received lots of requests from people for a way to display the HUD (rupees,
 
 **Using this method and my 4K textures, you can experience a truly immersive single-screen OoT3D experience with beautiful visuals!**
 
+<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-35-44" src="https://github.com/user-attachments/assets/a9788e93-5947-4ce8-827b-c668ccf0d555" />
+
+<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-36-35" src="https://github.com/user-attachments/assets/571c309f-3e4c-443b-aaa0-7e3f322c4a72" />
+
+<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-37-37" src="https://github.com/user-attachments/assets/ae7803ae-0068-436e-86c4-fa8777b7e2cc" />
+
+<img width="3840" height="2160" alt="Screenshot 2025-10-27 10-37-26" src="https://github.com/user-attachments/assets/a19cba4c-2cff-4fc7-a0c8-3262244a04a4" />
+
+
 ## How does this work?
 In short, this method uses chroma-keying (color masking) in third party software, OBS (Open Broadcasting Software), to mask out and overlay various UI elements from the bottom screen of the game to the top one. Basically copy-pasting the UI from the bottom screen to the top screen, which means you can play the game with only the top screen in fullscreen with no need to switch to the bottom screen as frequently (you still need to access it for some menus and item swaps, but it's not strictly necessary and the bottom screen can still be navigated using only a controller at any time). This setup means your game will be running in fullscreen in the background, while OBS captures the game's display output in the background and renders it in its own window, where the masked out UI elements get overlaid on top of. You can then set the OBS window to fullscreen, and use that as your primary game window for actually playing the game. There is no noticeable input lag with this method, however it is a bit more resource intensive than playing the game on it's own, so keep that in mind before you decide to try this method.
 
