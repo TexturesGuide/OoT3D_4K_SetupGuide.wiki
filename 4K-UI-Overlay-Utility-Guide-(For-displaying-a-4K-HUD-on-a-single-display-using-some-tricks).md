@@ -88,20 +88,38 @@ Right click on OoT3D in your games list > "**Open Custom Textures Location**".
 11. Now, in your emulator, **Enable 'Fullscreen'** _(View > Fullscreen, or the hotkey 'F11' on your keyboard)_
 
 
-12. In OBS, right click the video preview in the middle of the screen and select "Fullscreen projection" > The screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
+12. Make sure that the 4K textures are active in the game (i.e. it says "4K" on the title screen). If they are not, try pressing **'F7'** on your keyboard while in fullscreen- this should unload / load the custom textures if they ever become unloaded (they sometimes do when switching to and from fullscreen, this is an emulator bug).
+
+
+![alt](https://i.imgur.com/TWkDKJK.jpeg)
+> This is what OBS should look like now.
+
+
+12. And lastly, tab out of the game window (do not close fullscreen), bring up OBS again, **right click the Video Preview** in the middle of the screen and select "**Fullscreen projection**" > Select the screen you want to play on (this can be the same screen you're using for the game, it doesn't matter).
 
 ![alt](https://i.imgur.com/Nqx3Kee.png)
 
-That's it! You should now have a user interface visible on-screen in game. If you have any questions, please ask on Discord.
 
-Useful Information:
+**That's it!** You should now have the user interface visible on-screen, and you can play the game like normal inside of the OBS fullscreen preview. The settings should be automatically saved at this point, so next time you want to play all you need to do is open up the game in fullscreen and OBS, and it should work. If you have any questions, please ask on [Discord](https://discord.gg/5ECKCBa9).
+
+
+
+
+## Some important Information about the quirks of this method:
 
 * The UI is a WIP, and has several issues. They are all visual bugs though, and nothing game breaking, as this method modifies or adds no code to the game or emulator.
+
 * The touch screen will display as pink outside of OBS, this is normal because the way this method works is by "keying" out the pink color from the bottom screen and only leaving the icons and text to be projected onto OBS.
-* Naturally, it will work on all regions and language versions of the game.
-* You can use "J" on your keyboard to hide / unhide the extra UI elements. This is particularly useful in cutscenes, where some of the UI elements may display incorrectly and distrupt the experience.
-* Since the installation is external, uninstalling is simple. Just don't start OBS and set the game view back to how you want it.
+
+* This method works on all language versions my texture pack supports (at the time of writing this, that's English, German, Spanish and Japanese).
+
+* You can use "J" on your keyboard to hide / unhide the extra UI elements at any time during gameplay. This is particularly useful in cutscenes, where some of the UI elements may display incorrectly and disrupt the experience.
+
+* Since the installation is external, uninstalling is simple. Just don't start OBS and set the game view back to how you want it. However, you also need to re-install my 4K texture pack (overwrite the modified textures from this utility) or your bottom touch screen will still display as magenta.
 
 
-Made with love, enjoy! :D
--Henriko
+
+
+**Made with love, enjoy! :D**
+
+_**-Henriko**_
