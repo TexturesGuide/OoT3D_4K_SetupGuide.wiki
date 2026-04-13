@@ -89,11 +89,11 @@ With this cheat code, you can restore the red blood (which is green by default i
 
 _Note: This cheat has only been tested on the PAL (European) version of the game. It might not work on NTSC or JAP versions, need to be tested!_
 
-**[Ganon Blood (Red)]**
-**10514F78 00000078**
-**10514F7C 00000078**
-**10515194 00000078**
-**10515198 00000078**
+`[Ganon Blood (Red)]`
+`10514F78 00000078`
+`10514F7C 00000078`
+`10515194 00000078`
+`10515198 00000078`
 
 ## Optional - Make the bottom touch screen navigable using a controller (highly recommended):
 
