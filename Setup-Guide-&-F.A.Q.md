@@ -83,8 +83,19 @@ No game assets, roms, keys, emulators or other associated files are distributed 
 
 There are a few optional setups which have not / can not be enabled by default for various reasons. They are highly recommended, and you should consider following these instructions to add these features to get the best experience possible!
 
+## Optional - Restore Red Ganondorf Blood (Cheat Code)
 
-## Optional Make the bottom touch screen navigable using a controller (highly recommended):
+With this cheat code, you can restore the red blood (which is green by default in the 3ds version of OoT). Simply add it in your emulator, like Azahar, in the 'Game Properties' > 'Cheats' tab and it should work.
+
+_Note: This cheat has only been tested on the PAL (European) version of the game. It might not work on NTSC or JAP versions, need to be tested!_
+
+**[Ganon Blood (Red)]**
+**10514F78 00000078**
+**10514F7C 00000078**
+**10515194 00000078**
+**10515198 00000078**
+
+## Optional - Make the bottom touch screen navigable using a controller (highly recommended):
 
 You can set up the bottom touch screen to respond to button presses from the controller, to make opening things like the inventory and gear screens, and accessing the I and II buttons a lot easier. [This video around the 3:10 mark shows how to do this in the input binding section.](https://youtu.be/VKr8TzOj1mo?si=4_3zsYuM2-RjVG83&t=191)
 
