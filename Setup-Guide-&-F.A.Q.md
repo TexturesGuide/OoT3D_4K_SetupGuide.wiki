@@ -87,7 +87,7 @@ There are a few optional setups which have not / can not be enabled by default f
 
 With this cheat code, you can restore the red blood (which is green by default in the 3ds version of OoT). Simply add it in your emulator, like Azahar, in the 'Game Properties' > 'Cheats' tab and it should work.
 
-_Note: This cheat has only been tested on the PAL (European) version of the game. It might not work on NTSC or JAP versions, need to be tested!_
+_Note: This cheat has been tested on both the PAL (European), NTSC (North American) and JAP (Japanese) versions of the game. It should work on any version you're playing!_
 
 `[Ganon Blood (Red)]`
 
