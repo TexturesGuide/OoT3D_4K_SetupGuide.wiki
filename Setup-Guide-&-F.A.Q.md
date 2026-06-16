@@ -73,7 +73,7 @@ No game assets, roms, keys, emulators or other associated files are distributed 
 
 ## Optional Addons:
 
-[Download PS4/PS5 Buttons UI Icons Addon v4.0 (Playstation Layout) (Optional)](https://drive.google.com/file/d/1h6xdZyzVpaB1u10RiQqh8GDJiM65mRdK/view?usp=sharing)
+[Download PS4/PS5 Buttons UI Icons Addon v4.0 (Playstation Layout) (Optional)](https://drive.google.com/file/d/1_qbWIQCNAJ5G-Y6pmWc0Toz41jg7NhMu/view?usp=sharing)
 
 ### By Kekoulis & Spyros
 
